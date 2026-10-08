@@ -127,3 +127,11 @@
   [headers.values]
     Cache-Control = "private, no-store"
     X-Robots-Tag = "noindex, nofollow"
+
+# WBA Desk: Ben's private to-do app. Never indexed, never cached by a proxy,
+# always the latest code (it's tiny, so no cache-busting needed).
+[[headers]]
+  for = "/desk/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+    X-Robots-Tag = "noindex, nofollow"

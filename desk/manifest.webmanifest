@@ -1,0 +1,12 @@
+{
+  "name": "WBA Desk",
+  "short_name": "Desk",
+  "start_url": "/desk/",
+  "scope": "/desk/",
+  "display": "standalone",
+  "background_color": "#eeede5",
+  "theme_color": "#172923",
+  "icons": [
+    { "src": "/img/wba-icon-v3.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
