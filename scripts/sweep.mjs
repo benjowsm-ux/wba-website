@@ -20,7 +20,7 @@ import { join } from 'path';
 
 const BASE = process.argv[2] || 'http://localhost:8093';
 
-const PAGES = ['/', '/sites/', '/services/', '/about/', '/feed/',
+const PAGES = ['/', '/sites/', '/packages/', '/services/', '/about/', '/feed/',
                '/feed/back-of-house-app-harmony/', '/contact/',
                '/terms/', '/privacy/', '/website-terms/', '/404.html'];
 

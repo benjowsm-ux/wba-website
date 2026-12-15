@@ -19,7 +19,7 @@
  // Animate only when entering view. Content is visible even if JavaScript fails.
  if('IntersectionObserver' in window&&!reduced.matches){
   var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('is-arriving');observer.unobserve(entry.target);}});},{threshold:.08});
-  document.querySelectorAll('.unusual-offer>div,.unusual-services>a,.unusual-projects>a,.work-collection>a,.service-section>div,.included-grid>div,.project-story>div,.post-card,.subscription-details>div,.enquiry-layout>div,.enquiry-layout>form').forEach(function(el,i){el.style.setProperty('--arrival-delay',(i%3)*65+'ms');observer.observe(el);});
+  document.querySelectorAll('.site-offer>*,.do-grid>a,.steps-copy>*,.pack-pile,.tier-head>*,.single-prices>*,.sites-show>.pieces,.unusual-offer>div,.unusual-services>a,.unusual-projects>a,.work-collection>a,.service-section>div,.included-grid>div,.project-story>div,.post-card,.subscription-details>div,.enquiry-layout>div,.enquiry-layout>form').forEach(function(el,i){el.style.setProperty('--arrival-delay',(i%3)*65+'ms');observer.observe(el);});
  }
 })();
 // Keep the quick navigation aligned with the section currently being read.
@@ -36,10 +36,10 @@
  var form=document.getElementById('enquiry-start');if(!form)return;
  var service=document.getElementById('enquiry-service'),context=document.getElementById('enquiry-context');
  var requested=new URLSearchParams(location.search).get('service');
- if(['website','systems','design','marketing'].includes(requested))service.value=requested;
- function describe(){context.textContent=service.value==='website'?'£30/month. No upfront design or build fee.':'';}
+ if(['package','website','systems','design','marketing'].includes(requested))service.value=requested;
+ function describe(){context.textContent=service.value==='website'?'£30/month. No upfront design or build fee.':service.value==='package'?'From £249/month. No setup fee.':'';}
  service.addEventListener('change',describe);describe();
- form.addEventListener('submit',function(event){event.preventDefault();var business=document.getElementById('enquiry-business').value.trim(),note=document.getElementById('enquiry-note').value.trim();var about={website:'a website (£30/month)',systems:'an app or business system',design:'branding and design',marketing:'digital marketing'};var lines=['Hi WBA, I’d like to talk about '+(about[service.value]||'my business')+'.'];if(business)lines.push('Business: '+business);var text=lines.join('\n')+(note?'\n\n'+note:'');location.href='https://wa.me/447447571425?text='+encodeURIComponent(text);});
+ form.addEventListener('submit',function(event){event.preventDefault();var business=document.getElementById('enquiry-business').value.trim(),note=document.getElementById('enquiry-note').value.trim();var about={package:'a monthly package',website:'a website (£30/month)',systems:'an app or business system',design:'branding and design',marketing:'social media and marketing'};var lines=['Hi WBA, I’d like to talk about '+(about[service.value]||'my business')+'.'];if(business)lines.push('Business: '+business);var text=lines.join('\n')+(note?'\n\n'+note:'');location.href='https://wa.me/447447571425?text='+encodeURIComponent(text);});
 })();
 // The hero moves as one scene, with restrained depth rather than scroll effects.
 (function(){

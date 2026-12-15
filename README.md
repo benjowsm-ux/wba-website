@@ -7,7 +7,7 @@ See DESIGN-HANDOFF.md for the current design, validation and deployment notes. P
 
 ## The shape of it
 
-**Nav:** Home · Sites · Services · About · Feed
+**Nav:** What we do · Packages · Selected work · About WBA · Client space · Let's talk
 
 URLs are extensionless. Every page is a folder containing `index.html`, so the
 address bar reads `/sites/` rather than `/sites.html`. That works on any static
@@ -17,6 +17,7 @@ host, GitHub Pages included, with no configuration.
 |---|---|---|
 | `/` | `index.html` | Free-sites hero → intro → three pillars → contact |
 | `/sites/` | `sites/index.html` | The free site offer, in full |
+| `/packages/` | `packages/index.html` | Starter / Growth / Authority tiers, single-service prices, FAQ |
 | `/services/` | `services/index.html` | Build / Create / Grow, one section each |
 | `/about/` | `about/index.html` | Position and locality |
 | `/feed/` | `feed/index.html` | Every post, filterable by pillar — **generated** |
@@ -220,9 +221,10 @@ Four browser features do most of the work, and none of them is a library:
 
 ## Things worth knowing
 
-- **The site is not a marketing agency.** No social media management, no Meta
-  ads, no reviews carousel, no client logo wall. That was deliberate — don't let
-  it creep back in.
+- **Social media management, ads and photography are sold as packages** on
+  `/packages/` (added December 2026). Prices live on that page, so change them
+  there first. Still no reviews carousel and no client logo wall — don't let
+  those creep back in.
 - **`js/analytics.js` is cookieless** and needs no consent banner. `consent.js`
   only exists to gate a third-party tool if one is ever added; with nothing
   configured it renders nothing, which is correct rather than broken.

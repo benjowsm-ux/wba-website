@@ -78,6 +78,78 @@
   "h": 1080
  },
  {
+  "url": "/photos/post-brand-colours.webp",
+  "name": "post-brand-colours.webp",
+  "w": 680,
+  "h": 850
+ },
+ {
+  "url": "/photos/post-calendar.webp",
+  "name": "post-calendar.webp",
+  "w": 560,
+  "h": 700
+ },
+ {
+  "url": "/photos/post-google-review.webp",
+  "name": "post-google-review.webp",
+  "w": 680,
+  "h": 850
+ },
+ {
+  "url": "/photos/post-map.webp",
+  "name": "post-map.webp",
+  "w": 560,
+  "h": 700
+ },
+ {
+  "url": "/photos/post-people.webp",
+  "name": "post-people.webp",
+  "w": 560,
+  "h": 700
+ },
+ {
+  "url": "/photos/post-photography.webp",
+  "name": "post-photography.webp",
+  "w": 680,
+  "h": 850
+ },
+ {
+  "url": "/photos/post-weston.webp",
+  "name": "post-weston.webp",
+  "w": 560,
+  "h": 700
+ },
+ {
+  "url": "/photos/posts-authority-1.webp",
+  "name": "posts-authority-1.webp",
+  "w": 5160,
+  "h": 375
+ },
+ {
+  "url": "/photos/posts-authority-2.webp",
+  "name": "posts-authority-2.webp",
+  "w": 5160,
+  "h": 375
+ },
+ {
+  "url": "/photos/posts-growth-1.webp",
+  "name": "posts-growth-1.webp",
+  "w": 3864,
+  "h": 375
+ },
+ {
+  "url": "/photos/posts-growth-2.webp",
+  "name": "posts-growth-2.webp",
+  "w": 3864,
+  "h": 375
+ },
+ {
+  "url": "/photos/posts-starter.webp",
+  "name": "posts-starter.webp",
+  "w": 2568,
+  "h": 375
+ },
+ {
   "url": "/photos/promenade-town.jpg",
   "name": "promenade-town.jpg",
   "w": 1800,
@@ -130,5 +202,47 @@
   "name": "wba-print-2.jpg",
   "w": 1600,
   "h": 900
+ },
+ {
+  "url": "/photos/work-harmony-lake-phone.webp",
+  "name": "work-harmony-lake-phone.webp",
+  "w": 600,
+  "h": 1298
+ },
+ {
+  "url": "/photos/work-harmony-lake.webp",
+  "name": "work-harmony-lake.webp",
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "url": "/photos/work-harmony-room-phone.webp",
+  "name": "work-harmony-room-phone.webp",
+  "w": 600,
+  "h": 1298
+ },
+ {
+  "url": "/photos/work-harmony-room.webp",
+  "name": "work-harmony-room.webp",
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "url": "/photos/work-harmony-sofa.webp",
+  "name": "work-harmony-sofa.webp",
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "url": "/photos/work-harmony-sunset.webp",
+  "name": "work-harmony-sunset.webp",
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "url": "/photos/work-tidal-phone.webp",
+  "name": "work-tidal-phone.webp",
+  "w": 600,
+  "h": 1298
  }
 ]

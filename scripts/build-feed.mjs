@@ -553,6 +553,7 @@ function sitemap(posts){
   const pages = [
     ['/', '1.0', 'weekly'],
     ['/sites/', '1.0', 'monthly'],
+    ['/packages/', '1.0', 'monthly'],
     ['/services/', '0.9', 'monthly'],
     ['/about/', '0.7', 'monthly'],
     ['/work/', '0.9', 'monthly'],
@@ -781,12 +782,15 @@ writeFileSync('sitemap.xml', sitemap(posts));
    a new article is searchable the moment the Feed rebuilds, without anyone
    touching a script file. It is fetched once, on first open, so it costs a
    visitor who never presses Ctrl+K precisely nothing. */
-writeFileSync('search-index.json', JSON.stringify(posts.map(p => ({
+const PAGE_INDEX = [
+  { title: 'Packages', excerpt: 'Social media, photography, your website and Google for one monthly price. From £249 a month.', url: '/packages/', tags: ['packages', 'social media', 'photography', 'google', 'pricing'] }
+];
+writeFileSync('search-index.json', JSON.stringify(PAGE_INDEX.concat(posts.map(p => ({
   title: p.title,
   excerpt: p.excerpt || '',
   url: `/feed/${p.slug}/`,
   tags: p.tags || []
-}))));
+})))));
 
 injectPillarMedia(posts);
 injectSpotlight(posts);
