@@ -555,6 +555,9 @@ function sitemap(posts){
     ['/sites/', '1.0', 'monthly'],
     ['/packages/', '1.0', 'monthly'],
     ['/services/', '0.9', 'monthly'],
+    ['/services/branding/', '0.9', 'monthly'],
+    ['/services/social-media/', '0.9', 'monthly'],
+    ['/services/local-seo/', '0.9', 'monthly'],
     ['/about/', '0.7', 'monthly'],
     ['/work/', '0.9', 'monthly'],
     ['/work/harmony/', '0.8', 'monthly'],
@@ -783,7 +786,10 @@ writeFileSync('sitemap.xml', sitemap(posts));
    touching a script file. It is fetched once, on first open, so it costs a
    visitor who never presses Ctrl+K precisely nothing. */
 const PAGE_INDEX = [
-  { title: 'Packages', excerpt: 'Social media, photography, your website and Google for one monthly price. From £249 a month.', url: '/packages/', tags: ['packages', 'social media', 'photography', 'google', 'pricing'] }
+  { title: 'Packages', excerpt: 'Social media, photography, your website and Google for one monthly price. From £249 a month.', url: '/packages/', tags: ['packages', 'social media', 'photography', 'google', 'pricing'] },
+  {"title":"Branding and design","excerpt":"Logos, menus, print, signs and photography for independent businesses in Weston-super-Mare. Logo and brand kit from £150.","url":"/services/branding/","tags":["branding","design","weston"]},
+  {"title":"Social media management","excerpt":"Social media management for Weston-super-Mare businesses. Posts planned, written and designed for you. £175 a month per account, no minimum term.","url":"/services/social-media/","tags":["social","media","management","weston"]},
+  {"title":"Local SEO and Google Business Profile management","excerpt":"Local SEO and Google Business Profile management for Weston-super-Mare businesses. Listings and local SEO £100 one-off, Google profile £60 a month.","url":"/services/local-seo/","tags":["local","seo","google","business","profile","management","weston"]}
 ];
 writeFileSync('search-index.json', JSON.stringify(PAGE_INDEX.concat(posts.map(p => ({
   title: p.title,
